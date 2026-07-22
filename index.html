@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Muhammad Saqlain Atta | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <!-- Three.js Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">MSA</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-text">Saqlain</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="btn-hire">Hire Me</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <div class="hero-tag animate-tag">
+        <span class="tag-dot"></span> Available for Remote Internships
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line" id="line1">Muhammad</span>
+        <span class="title-line gradient-text" id="line2">Saqlain Atta</span>
+      </h1>
+      <div class="hero-roles">
+        <span class="role-prefix">I am a </span>
+        <span class="typed-text" id="typed"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        CS Student at UET Lahore · Web Developer · Article Writer & Web Designer at
+        <a href="https://globexauae.com/" target="_blank" class="highlight-link">Globex UAE</a>
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn-secondary">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/Atta657" target="_blank" class="social-icon" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="mailto:saqlainatta9898@gmail.com" class="social-icon" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-wrapper">
+        <div class="photo-glow"></div>
+        <div class="photo-ring ring1"></div>
+        <div class="photo-ring ring2"></div>
+        <div class="photo-container">
+          <img src="assets/profile.png" alt="Muhammad Saqlain Atta" class="profile-photo" />
+        </div>
+        <div class="floating-badge badge1">
+          <i class="fas fa-code"></i><span>Web Dev</span>
+        </div>
+        <div class="floating-badge badge2">
+          <i class="fas fa-pen-nib"></i><span>Content</span>
+        </div>
+        <div class="floating-badge badge3">
+          <i class="fas fa-database"></i><span>SQL</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-para">
+            I'm a <strong>Computer Science student at UET Lahore</strong> (3rd Semester, 2025–2029),
+            passionate about building clean, functional web experiences and writing technical content.
+          </p>
+          <p class="about-para">
+            I work at <a href="https://globexauae.com/" target="_blank" class="highlight-link"><strong>Globex UAE</strong></a>
+            where I handle <strong>article posting</strong> and <strong>web page design</strong> — crafting
+            SEO-aware content, structuring web pages, and maintaining a consistent digital presence for the brand.
+          </p>
+          <p class="about-para">
+            My technical foundation spans <strong>OOP, Data Structures, and full-lifecycle project delivery</strong>.
+            I'm comfortable picking up new platforms fast and currently building toward CMS-based development with WordPress.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span>
+              <p>Projects Built</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
+              <p>Languages Known</p>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="1">0</span><span class="stat-plus">+</span>
+              <p>Years Experience</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-details">
+          <div class="detail-card glass-card">
+            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+            <p class="detail-main">University of Engineering & Technology</p>
+            <p class="detail-sub">B.Sc. Computer Science · 3rd Semester</p>
+            <p class="detail-sub">2025 – 2029</p>
+          </div>
+          <div class="detail-card glass-card">
+            <h3><i class="fas fa-briefcase"></i> Current Role</h3>
+            <p class="detail-main">Globex UAE</p>
+            <p class="detail-sub">Article Writer & Web Page Designer</p>
+            <p class="detail-sub">
+              <a href="https://globexauae.com/" target="_blank" class="highlight-link">globexauae.com</a>
+            </p>
+          </div>
+          <div class="detail-card glass-card">
+            <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+            <p class="detail-main">MuzaffarGarh, Pakistan</p>
+            <p class="detail-sub">Open to Remote Worldwide</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="skills-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <i class="fas fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">C++</span>
+            <span class="pill">C#</span>
+            <span class="pill">Java</span>
+            <span class="pill">Python</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <i class="fas fa-globe"></i>
+            <h3>Web & Content</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">HTML5</span>
+            <span class="pill">CSS3</span>
+            <span class="pill">Responsive Design</span>
+            <span class="pill">On-Page SEO</span>
+            <span class="pill">Content Structuring</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <i class="fas fa-database"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">MySQL</span>
+            <span class="pill">SQL Server</span>
+            <span class="pill">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <i class="fas fa-tools"></i>
+            <h3>Tools & Concepts</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">Git / GitHub</span>
+            <span class="pill">OOP</span>
+            <span class="pill">Data Structures</span>
+            <span class="pill">File Handling</span>
+            <span class="pill">Software Eng.</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <i class="fas fa-pen-alt"></i>
+            <h3>Office & Writing</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">MS Word (Advanced)</span>
+            <span class="pill">Excel</span>
+            <span class="pill">PowerPoint</span>
+            <span class="pill">Tech Documentation</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card">
+          <div class="skill-cat-header">
+            <i class="fas fa-star"></i>
+            <h3>Core Competencies</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="pill">Attention to Detail</span>
+            <span class="pill">Team Collaboration</span>
+            <span class="pill">Debugging & Testing</span>
+            <span class="pill">Self-Directed Learning</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience" class="experience-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Experience & <span class="gradient-text">Work</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-badge">Current</div>
+            <h3>Article Writer & Web Designer</h3>
+            <h4><a href="https://globexauae.com/" target="_blank" class="highlight-link">Globex UAE</a></h4>
+            <p class="timeline-date"><i class="fas fa-calendar"></i> 2024 – Present</p>
+            <ul class="timeline-list">
+              <li>Write and post SEO-optimized articles on the Globex UAE website</li>
+              <li>Design and structure web pages for consistent brand presentation</li>
+              <li>Apply on-page SEO techniques — meta structuring, heading hierarchy, keyword placement</li>
+              <li>Maintain content calendar and ensure timely publication of digital assets</li>
+              <li>Collaborate on improving UX layout of existing web pages</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>SEO</span><span>Web Design</span><span>Content Writing</span><span>HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content glass-card">
+            <h3>Technical Lead / Developer</h3>
+            <h4>UET Lahore · Software Dev Projects</h4>
+            <p class="timeline-date"><i class="fas fa-calendar"></i> 2025 – Present</p>
+            <ul class="timeline-list">
+              <li>Spearheaded Git/GitHub version control setups for automated lab tracking</li>
+              <li>Collaborated in agile sprint cycles to build 5+ terminal and desktop clients</li>
+              <li>Authored detailed technical documentation for each project</li>
+              <li>Led a 5-member team for PharmaPlus — a real client project</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Git</span><span>Agile</span><span>Team Lead</span><span>Documentation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-hospital"></i></div>
+            <div class="project-status completed">Completed</div>
+          </div>
+          <h3 class="project-title">Hospital Management System</h3>
+          <p class="project-stack">HTML5 & CSS3 · AICT Project</p>
+          <p class="project-desc">
+            Responsive web interface for hospital operations. Reduced patient registration errors by 30%
+            by redesigning form-entry UI and validation logic. Built integrated web terminal to automate
+            patient logs, scheduling, and live room queries.
+          </p>
+          <div class="project-tags">
+            <span>HTML5</span><span>CSS3</span><span>Responsive UI</span><span>Form Validation</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-pills"></i></div>
+            <div class="project-status completed">Completed</div>
+          </div>
+          <h3 class="project-title">PharmaPlus</h3>
+          <p class="project-stack">Java · SQL · HTML5 · CSS3 · 5-member Team · Real Client</p>
+          <p class="project-desc">
+            Full lifecycle pharmaceutical management system built for a real external client.
+            Directed a 5-member team, tracking medical rep interactions. Authored system architecture
+            documentation for both academic and client review.
+          </p>
+          <div class="project-tags">
+            <span>Java</span><span>SQL</span><span>Team Lead</span><span>Client Project</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-book"></i></div>
+            <div class="project-status completed">Completed</div>
+          </div>
+          <h3 class="project-title">Library Management System</h3>
+          <p class="project-stack">C++ · Data Structures</p>
+          <p class="project-desc">
+            Console application with secure file handling for multi-session persistent record indexing.
+            Designed custom search/sort algorithms significantly improving book query performance
+            and record retrieval times.
+          </p>
+          <div class="project-tags">
+            <span>C++</span><span>Data Structures</span><span>Algorithms</span><span>File I/O</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-gamepad"></i></div>
+            <div class="project-status completed">Completed</div>
+          </div>
+          <h3 class="project-title">Highway Survival Game</h3>
+          <p class="project-stack">C# · OOP · Unity Development</p>
+          <p class="project-desc">
+            2D arcade scrolling engine with custom object collision rules. Implemented strict
+            debugging and unit testing for frame-rate throttling and memory safety.
+            Built with clean OOP architecture using Unity.
+          </p>
+          <div class="project-tags">
+            <span>C#</span><span>Unity</span><span>OOP</span><span>Game Dev</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact-section section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            I'm actively seeking remote internships in web development, technical content writing,
+            and software engineering. Let's talk!
+          </p>
+          <div class="contact-items">
+            <div class="contact-item glass-card">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <p class="ci-label">Email</p>
+                <a href="mailto:saqlainatta9898@gmail.com" class="ci-value">saqlainatta9898@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fas fa-phone"></i>
+              <div>
+                <p class="ci-label">Phone</p>
+                <a href="tel:+923196889575" class="ci-value">+92 319 6889575</a>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <p class="ci-label">Location</p>
+                <p class="ci-value">MuzaffarGarh, Pakistan</p>
+              </div>
+            </div>
+            <div class="contact-item glass-card">
+              <i class="fab fa-linkedin-in"></i>
+              <div>
+                <p class="ci-label">LinkedIn</p>
+                <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" class="ci-value">saqlain-atta-900bb8350</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass-card" id="contact-form">
+          <div id="form-message" class="form-message hidden"></div>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me more..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-submit" id="submit-btn">
+            <span id="btn-text">Send Message</span>
+            <i class="fas fa-paper-plane" id="btn-icon"></i>
+            <div class="btn-loader hidden" id="btn-loader"></div>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>
+          <span class="logo-text">Saqlain</span>
+          <span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">© 2026 Muhammad Saqlain Atta. Built with passion.</p>
+        <div class="footer-socials">
+          <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Atta657" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:saqlainatta9898@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
