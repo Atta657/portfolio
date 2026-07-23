@@ -372,18 +372,18 @@ function initCursor() {
   });
 }
 
-/* ─── CONTACT FORM ──────────────────────────────────── */
+/* ─── CONTACT FORM (Web3Forms — no backend needed) ─── */
 function initContactForm() {
   const form = document.getElementById('contact-form');
   if (!form) return;
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const btn = document.getElementById('submit-btn');
-    const btnText = document.getElementById('btn-text');
-    const btnIcon = document.getElementById('btn-icon');
+    const btn       = document.getElementById('submit-btn');
+    const btnText   = document.getElementById('btn-text');
+    const btnIcon   = document.getElementById('btn-icon');
     const btnLoader = document.getElementById('btn-loader');
-    const msg = document.getElementById('form-message');
+    const msg       = document.getElementById('form-message');
 
     /* Loading state */
     btnText.textContent = 'Sending...';
@@ -392,28 +392,29 @@ function initContactForm() {
     btn.disabled = true;
     msg.className = 'form-message hidden';
 
-    const data = {
-      name: form.name.value.trim(),
-      email: form.email.value.trim(),
-      subject: form.subject.value.trim(),
-      message: form.message.value.trim(),
-    };
-
     try {
-      const res = await fetch('http://localhost:4000/api/contact', {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(data),
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          access_key: '8f47c269-353f-4d39-b350-fac72444eed9',
+          name:       form.name.value.trim(),
+          email:      form.email.value.trim(),
+          subject:    form.subject.value.trim(),
+          message:    form.message.value.trim(),
+          from_name:  'Portfolio Contact Form',
+        }),
       });
+
       const json = await res.json();
 
-      if (res.ok) {
+      if (res.ok && json.success) {
         msg.className = 'form-message success';
-        msg.textContent = '✓ Message sent successfully! I\'ll get back to you soon.';
+        msg.textContent = '✓ Message sent! I will get back to you soon.';
         form.reset();
-        anime({ targets: msg, opacity: [0,1], translateY: [-10,0], duration: 400, easing: 'easeOutExpo' });
+        anime({ targets: msg, opacity: [0,1], translateY: [-10,0], duration: 500, easing: 'easeOutExpo' });
       } else {
-        throw new Error(json.error || 'Failed to send message.');
+        throw new Error(json.message || 'Failed to send. Please try again.');
       }
     } catch (err) {
       msg.className = 'form-message error';
