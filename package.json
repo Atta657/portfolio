@@ -1,0 +1,11 @@
+{
+  "name": "saqlain-portfolio",
+  "version": "1.0.0",
+  "description": "Full-stack portfolio — Muhammad Saqlain Atta",
+  "private": true,
+  "scripts": {
+    "backend": "cd backend && npm install && npm run dev",
+    "install:backend": "cd backend && npm install"
+  },
+  "workspaces": []
+}

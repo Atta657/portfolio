@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="gameBg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140822"/>
+      <stop offset="50%" stop-color="#200d36"/>
+      <stop offset="100%" stop-color="#0a0414"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1530"/>
+      <stop offset="100%" stop-color="#0e071a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#gameBg)"/>
+
+  <!-- Top bar UI -->
+  <rect x="20" y="16" width="360" height="26" rx="5" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.28)" stroke-width="1"/>
+  <circle cx="34" cy="29" r="4" fill="#a855f7"/>
+  <text x="46" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#c084fc" font-weight="bold">UNITY 2D // HIGHWAY SURVIVAL ARCADE ENGINE</text>
+  <text x="315" y="32" font-family="'JetBrains Mono', monospace" font-size="8" fill="#34d399">60 FPS LOCKED</text>
+
+  <!-- Perspective Highway Lane -->
+  <polygon points="130,50 270,50 330,145 70,145" fill="url(#roadGrad)" stroke="rgba(168,85,247,0.3)" stroke-width="1.5"/>
+  
+  <!-- Dashed center lines -->
+  <line x1="200" y1="55" x2="200" y2="70" stroke="#fbbf24" stroke-width="2"/>
+  <line x1="200" y1="80" x2="200" y2="100" stroke="#fbbf24" stroke-width="2.5"/>
+  <line x1="200" y1="112" x2="200" y2="140" stroke="#fbbf24" stroke-width="3"/>
+
+  <!-- Player Car -->
+  <rect x="185" y="105" width="30" height="34" rx="5" fill="#a855f7" stroke="#e9d5ff" stroke-width="1.5"/>
+  <rect x="190" y="112" width="20" height="12" rx="2" fill="#3b0764"/>
+  <circle cx="189" cy="107" r="2" fill="#38bdf8"/>
+  <circle cx="211" cy="107" r="2" fill="#38bdf8"/>
+
+  <!-- Obstacle Car -->
+  <rect x="145" y="65" width="22" height="26" rx="4" fill="#ef4444" stroke="#fca5a5" stroke-width="1"/>
+
+  <!-- Stat chips -->
+  <rect x="25" y="148" width="105" height="36" rx="6" fill="rgba(20,8,36,0.85)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+  <text x="35" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">ENGINE ARCHITECTURE</text>
+  <text x="35" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#c084fc" font-weight="bold">Unity / C# OOP</text>
+
+  <rect x="145" y="148" width="110" height="36" rx="6" fill="rgba(20,8,36,0.85)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
+  <text x="155" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">PHYSICS &amp; COLLISION</text>
+  <text x="155" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">Custom Swept AABB</text>
+
+  <rect x="270" y="148" width="105" height="36" rx="6" fill="rgba(20,8,36,0.85)" stroke="rgba(245,158,11,0.25)" stroke-width="1"/>
+  <text x="280" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">PERFORMANCE</text>
+  <text x="280" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#f59e0b" font-weight="bold">Zero GC Spike</text>
+</svg>

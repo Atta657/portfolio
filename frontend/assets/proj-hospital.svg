@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="hospBg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#081220"/>
+      <stop offset="50%" stop-color="#0a192c"/>
+      <stop offset="100%" stop-color="#050d18"/>
+    </linearGradient>
+    <linearGradient id="ecgGrad" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#hospBg)"/>
+
+  <!-- Top bar UI -->
+  <rect x="20" y="16" width="360" height="26" rx="5" fill="rgba(99,102,241,0.1)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <circle cx="34" cy="29" r="4" fill="#34d399"/>
+  <text x="46" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">CAREPLUS WEB // HOSPITAL ADMISSIONS &amp; TRIAGE</text>
+  <text x="315" y="32" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38bdf8">BEDS: 88% OCC.</text>
+
+  <!-- ECG Line -->
+  <path d="M 30 100 L 110 100 L 120 80 L 130 125 L 145 65 L 160 115 L 170 100 L 230 100 L 240 75 L 255 130 L 270 55 L 285 120 L 295 100 L 370 100" stroke="url(#ecgGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Live Pulse Dot -->
+  <circle cx="270" cy="55" r="4" fill="#34d399"/>
+  <circle cx="270" cy="55" r="8" fill="none" stroke="#34d399" opacity="0.6"/>
+
+  <!-- Stat chips -->
+  <rect x="25" y="148" width="105" height="36" rx="6" fill="rgba(6,16,32,0.85)" stroke="rgba(56,189,248,0.25)" stroke-width="1"/>
+  <text x="35" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">ADMITTED PATIENTS</text>
+  <text x="35" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#eef0ff" font-weight="bold">342 Active</text>
+
+  <rect x="145" y="148" width="110" height="36" rx="6" fill="rgba(6,16,32,0.85)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
+  <text x="155" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">TRIAGE ACCURACY</text>
+  <text x="155" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">+30% Reduced Err</text>
+
+  <rect x="270" y="148" width="105" height="36" rx="6" fill="rgba(6,16,32,0.85)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <text x="280" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">QUEUE STATUS</text>
+  <text x="280" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#818cf8" font-weight="bold">Real-Time Sync</text>
+</svg>

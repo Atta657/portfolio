@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="pharmaBg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071410"/>
+      <stop offset="50%" stop-color="#091f18"/>
+      <stop offset="100%" stop-color="#050e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#pharmaBg)"/>
+
+  <!-- Top bar UI -->
+  <rect x="20" y="16" width="360" height="26" rx="5" fill="rgba(52,211,153,0.1)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
+  <circle cx="34" cy="29" r="4" fill="#34d399"/>
+  <text x="46" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">PHARMAPLUS // BATCH INVENTORY &amp; MEDICAL REP TRACKER</text>
+  <text x="315" y="32" font-family="'JetBrains Mono', monospace" font-size="8" fill="#f59e0b">SQL SERVER</text>
+
+  <!-- Stock inventory table mockup -->
+  <rect x="25" y="52" width="350" height="85" rx="6" fill="rgba(4,12,9,0.92)" stroke="rgba(52,211,153,0.2)" stroke-width="1"/>
+  
+  <text x="35" y="70" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#8892b8">BATCH-8821</text>
+  <text x="120" y="70" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#eef0ff">Amoxicillin 500mg</text>
+  <text x="250" y="70" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#34d399">Qty: 12,000</text>
+  <text x="330" y="70" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#34d399">IN STOCK</text>
+  <line x1="30" y1="77" x2="365" y2="77" stroke="rgba(52,211,153,0.1)" stroke-width="1"/>
+
+  <text x="35" y="92" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#8892b8">BATCH-9014</text>
+  <text x="120" y="92" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#eef0ff">Paracetamol 650mg</text>
+  <text x="250" y="92" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#34d399">Qty: 45,000</text>
+  <text x="330" y="92" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#34d399">IN STOCK</text>
+  <line x1="30" y1="99" x2="365" y2="99" stroke="rgba(52,211,153,0.1)" stroke-width="1"/>
+
+  <text x="35" y="114" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#8892b8">BATCH-4412</text>
+  <text x="120" y="114" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#eef0ff">Ceftriaxone 1g Inj</text>
+  <text x="250" y="114" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#f59e0b">Qty: 3,200</text>
+  <text x="330" y="114" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#f59e0b">LOW STOCK</text>
+  <line x1="30" y1="121" x2="365" y2="121" stroke="rgba(52,211,153,0.1)" stroke-width="1"/>
+
+  <text x="35" y="132" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#8892b8">BATCH-7731</text>
+  <text x="120" y="132" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#eef0ff">Metformin 850mg</text>
+  <text x="250" y="132" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#34d399">Qty: 28,400</text>
+  <text x="330" y="132" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#34d399">IN STOCK</text>
+
+  <!-- Stat chips -->
+  <rect x="25" y="148" width="105" height="36" rx="6" fill="rgba(4,16,10,0.85)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
+  <text x="35" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">TOTAL SKUS</text>
+  <text x="35" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">4,250 Products</text>
+
+  <rect x="145" y="148" width="110" height="36" rx="6" fill="rgba(4,16,10,0.85)" stroke="rgba(245,158,11,0.25)" stroke-width="1"/>
+  <text x="155" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">DAILY ORDERS</text>
+  <text x="155" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#f59e0b" font-weight="bold">1,840 Logged</text>
+
+  <rect x="270" y="148" width="105" height="36" rx="6" fill="rgba(4,16,10,0.85)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <text x="280" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">TEAM LEAD ROLE</text>
+  <text x="280" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#818cf8" font-weight="bold">5-Member Team</text>
+</svg>

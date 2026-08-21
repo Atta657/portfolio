@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="libBg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080e1e"/>
+      <stop offset="50%" stop-color="#0e172e"/>
+      <stop offset="100%" stop-color="#060b16"/>
+    </linearGradient>
+    <linearGradient id="codeGlow" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#libBg)"/>
+
+  <!-- Top bar UI -->
+  <rect x="20" y="16" width="360" height="26" rx="5" fill="rgba(99,102,241,0.12)" stroke="rgba(99,102,241,0.28)" stroke-width="1"/>
+  <circle cx="34" cy="29" r="4" fill="#6366f1"/>
+  <text x="46" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#818cf8" font-weight="bold">C++ CORE // BINARY FILE INDEXING &amp; SEARCH ENGINE</text>
+  <text x="325" y="32" font-family="'JetBrains Mono', monospace" font-size="8" fill="#34d399">O(log N)</text>
+
+  <!-- Left: Binary Search Tree Visualization -->
+  <circle cx="65" cy="72" r="11" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="65" y="75" font-family="'JetBrains Mono', monospace" font-size="7" fill="#eef0ff" text-anchor="middle">ROOT</text>
+
+  <line x1="60" y1="83" x2="45" y2="105" stroke="rgba(99,102,241,0.4)" stroke-width="1.2"/>
+  <line x1="70" y1="83" x2="85" y2="105" stroke="rgba(99,102,241,0.4)" stroke-width="1.2"/>
+
+  <circle cx="45" cy="115" r="10" fill="rgba(52,211,153,0.2)" stroke="#34d399" stroke-width="1.2"/>
+  <text x="45" y="118" font-family="'JetBrains Mono', monospace" font-size="6" fill="#34d399" text-anchor="middle">L-IDX</text>
+
+  <circle cx="85" cy="115" r="10" fill="rgba(245,158,11,0.2)" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="85" y="118" font-family="'JetBrains Mono', monospace" font-size="6" fill="#f59e0b" text-anchor="middle">R-IDX</text>
+
+  <!-- Right: Code editor terminal -->
+  <rect x="120" y="52" width="260" height="85" rx="6" fill="rgba(4,7,16,0.92)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <text x="132" y="70" font-family="'JetBrains Mono', monospace" font-size="8" fill="#818cf8">// Binary File Stream Book Indexer</text>
+  <text x="132" y="85" font-family="'JetBrains Mono', monospace" font-size="8" fill="#34d399">fstream file("catalog.dat", ios::in | ios::binary);</text>
+  <text x="132" y="100" font-family="'JetBrains Mono', monospace" font-size="8" fill="#eef0ff">while(file.read((char*)&amp;record, sizeof(BookRecord))) {</text>
+  <text x="144" y="115" font-family="'JetBrains Mono', monospace" font-size="8" fill="#f59e0b">  avlTree.insert(record.isbn, record.offset);</text>
+  <text x="132" y="130" font-family="'JetBrains Mono', monospace" font-size="8" fill="#818cf8">}</text>
+
+  <!-- Stat chips -->
+  <rect x="25" y="148" width="105" height="36" rx="6" fill="rgba(8,16,32,0.85)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <text x="35" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">SEARCH COMPLEXITY</text>
+  <text x="35" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#818cf8" font-weight="bold">O(log N) Instant</text>
+
+  <rect x="145" y="148" width="110" height="36" rx="6" fill="rgba(8,16,32,0.85)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
+  <text x="155" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">FILE I/O HANDLING</text>
+  <text x="155" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">Binary Stream</text>
+
+  <rect x="270" y="148" width="105" height="36" rx="6" fill="rgba(8,16,32,0.85)" stroke="rgba(245,158,11,0.25)" stroke-width="1"/>
+  <text x="280" y="162" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">SORTING ENGINE</text>
+  <text x="280" y="175" font-family="'JetBrains Mono', monospace" font-size="9" fill="#f59e0b" font-weight="bold">Custom Indexed</text>
+</svg>

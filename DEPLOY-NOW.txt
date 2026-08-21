@@ -1,0 +1,36 @@
+═══════════════════════════════════════════
+    GET YOUR PORTFOLIO ONLINE IN 90 SECONDS
+═══════════════════════════════════════════
+
+METHOD: Vercel (easiest, no command line)
+
+STEPS:
+------
+
+1. Go to: https://vercel.com/login
+
+2. Sign in with GitHub or Email (takes 10 seconds)
+
+3. After login, click: "Add New..." → "Project"
+
+4. Click "Browse" or just DRAG this folder from File Explorer:
+   
+   C:\Users\User\OneDrive\Desktop\mee\frontend
+
+5. Vercel auto-detects it. Click "Deploy"
+
+6. Wait 20 seconds
+
+7. YOUR LINK: https://mee-XXXX.vercel.app
+   (copy the exact link Vercel shows)
+
+8. RENAME (optional): Settings → Domains → Change to:
+   saqlain-atta.vercel.app
+
+═══════════════════════════════════════════
+
+That's it. Your portfolio is live forever (free).
+
+Share that link with any company.
+
+═══════════════════════════════════════════

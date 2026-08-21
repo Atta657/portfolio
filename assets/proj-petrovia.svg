@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" fill="none">
+  <defs>
+    <linearGradient id="petroBg" x1="0" y1="0" x2="400" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070d1a"/>
+      <stop offset="50%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#060b14"/>
+    </linearGradient>
+    <linearGradient id="petroGlow" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#petroBg)"/>
+  
+  <!-- Subtle grid -->
+  <line x1="0" y1="40" x2="400" y2="40" stroke="rgba(52,211,153,0.08)" stroke-width="1"/>
+  <line x1="0" y1="90" x2="400" y2="90" stroke="rgba(52,211,153,0.08)" stroke-width="1"/>
+  <line x1="0" y1="140" x2="400" y2="140" stroke="rgba(52,211,153,0.08)" stroke-width="1"/>
+  <line x1="80" y1="0" x2="80" y2="200" stroke="rgba(52,211,153,0.06)" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="200" stroke="rgba(52,211,153,0.06)" stroke-width="1"/>
+  <line x1="320" y1="0" x2="320" y2="200" stroke="rgba(52,211,153,0.06)" stroke-width="1"/>
+
+  <!-- Top bar UI -->
+  <rect x="20" y="16" width="360" height="26" rx="5" fill="rgba(99,102,241,0.1)" stroke="rgba(99,102,241,0.2)" stroke-width="1"/>
+  <circle cx="34" cy="29" r="4" fill="#34d399"/>
+  <text x="46" y="32" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34d399" font-weight="bold">PETROVIA AI // SEISMIC TELEMETRY STREAM</text>
+  <text x="320" y="32" font-family="'JetBrains Mono', monospace" font-size="8" fill="#818cf8">99.4% ACCURACY</text>
+
+  <!-- Live Waveform chart -->
+  <path d="M 30 115 Q 60 70 90 110 T 150 85 T 210 125 T 270 65 T 330 95 T 370 70" fill="none" stroke="url(#petroGlow)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 30 115 Q 60 70 90 110 T 150 85 T 210 125 T 270 65 T 330 95 T 370 70 L 370 160 L 30 160 Z" fill="url(#petroGlow)" opacity="0.08"/>
+
+  <!-- Pulse points -->
+  <circle cx="270" cy="65" r="4" fill="#34d399"/>
+  <circle cx="270" cy="65" r="8" fill="none" stroke="#34d399" opacity="0.5"/>
+  <circle cx="150" cy="85" r="3" fill="#38bdf8"/>
+
+  <!-- Stat chips -->
+  <rect x="30" y="150" width="100" height="34" rx="6" fill="rgba(10,20,40,0.8)" stroke="rgba(52,211,153,0.25)" stroke-width="1"/>
+  <text x="40" y="163" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">WELLHEAD FLOW</text>
+  <text x="40" y="176" font-family="'JetBrains Mono', monospace" font-size="9" fill="#eef0ff" font-weight="bold">1,284 BPD</text>
+
+  <rect x="150" y="150" width="100" height="34" rx="6" fill="rgba(10,20,40,0.8)" stroke="rgba(99,102,241,0.25)" stroke-width="1"/>
+  <text x="160" y="163" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">RESERVOIR PRESS.</text>
+  <text x="160" y="176" font-family="'JetBrains Mono', monospace" font-size="9" fill="#eef0ff" font-weight="bold">4,820 PSI</text>
+
+  <rect x="270" y="150" width="100" height="34" rx="6" fill="rgba(10,20,40,0.8)" stroke="rgba(245,158,11,0.25)" stroke-width="1"/>
+  <text x="280" y="163" font-family="'JetBrains Mono', monospace" font-size="7" fill="#8892b8">AI INFERENCE</text>
+  <text x="280" y="176" font-family="'JetBrains Mono', monospace" font-size="9" fill="#f59e0b" font-weight="bold">ACTIVE (0.8s)</text>
+</svg>

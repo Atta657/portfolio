@@ -1,335 +1,480 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Muhammad Saqlain Atta | Portfolio</title>
-  <link rel="stylesheet" href="css/styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <title>Muhammad Saqlain Atta — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/styles.css"/>
 </head>
 <body>
-  <!-- Three.js Canvas Background -->
-  <canvas id="bg-canvas"></canvas>
 
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursor-dot"></div>
-  <div class="cursor-ring" id="cursor-ring"></div>
+  <!-- CURSOR -->
+  <div id="c-dot"></div>
+  <div id="c-ring"></div>
+  <div id="c-aura"></div>
+  <canvas id="c-trail-canvas"></canvas>
 
-  <!-- Loader -->
-  <div id="loader">
-    <div class="loader-content">
-      <div class="loader-logo">MSA</div>
-      <div class="loader-bar"><div class="loader-fill"></div></div>
-      <p class="loader-text">Initializing...</p>
+  <!-- MATRIX RAIN CANVAS -->
+  <canvas id="matrix-canvas"></canvas>
+
+  <!-- DEEP SPACE THREE.JS -->
+  <canvas id="universe"></canvas>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="pl-wrap">
+      <div class="pl-logo">
+        <span class="pl-l1">M</span><span class="pl-l2">S</span><span class="pl-l3">A</span>
+      </div>
+      <div class="pl-code" id="pl-code"></div>
+      <div class="pl-bar-wrap"><div class="pl-bar" id="pl-bar"></div></div>
+      <div class="pl-pct" id="pl-pct">0<span>%</span></div>
     </div>
   </div>
 
-  <!-- Navigation -->
-  <nav id="navbar">
-    <div class="nav-logo">
-      <span class="logo-bracket">&lt;</span>
-      <span class="logo-text">Saqlain</span>
-      <span class="logo-bracket">/&gt;</span>
-    </div>
-    <ul class="nav-links">
-      <li><a href="#home" class="nav-link active">Home</a></li>
-      <li><a href="#about" class="nav-link">About</a></li>
-      <li><a href="#skills" class="nav-link">Skills</a></li>
-      <li><a href="#experience" class="nav-link">Experience</a></li>
-      <li><a href="#projects" class="nav-link">Projects</a></li>
-      <li><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="#contact" class="btn-hire">Hire Me</a>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- Mobile Menu -->
-  <div class="mobile-menu" id="mobile-menu">
-    <ul>
-      <li><a href="#home" class="mob-link">Home</a></li>
-      <li><a href="#about" class="mob-link">About</a></li>
-      <li><a href="#skills" class="mob-link">Skills</a></li>
-      <li><a href="#experience" class="mob-link">Experience</a></li>
-      <li><a href="#projects" class="mob-link">Projects</a></li>
-      <li><a href="#contact" class="mob-link">Contact</a></li>
-    </ul>
+  <!-- NAV -->
+  <header id="nav">
+    <a href="#home" class="nav-brand">
+      <div class="brand-ico">S</div>
+      <span>aqlain<span class="nd">.</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about"      class="nl" data-num="01">About</a>
+      <a href="#skills"     class="nl" data-num="02">Skills</a>
+      <a href="#experience" class="nl" data-num="03">Experience</a>
+      <a href="#projects"   class="nl" data-num="04">Projects</a>
+      <a href="#contact"    class="nl" data-num="05">Contact</a>
+    </nav>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </header>
+  <div class="mob-nav" id="mob-nav">
+    <a href="#about"      class="mn">About</a>
+    <a href="#skills"     class="mn">Skills</a>
+    <a href="#experience" class="mn">Experience</a>
+    <a href="#projects"   class="mn">Projects</a>
+    <a href="#contact"    class="mn">Contact</a>
   </div>
 
-  <!-- ===== HERO SECTION ===== -->
-  <section id="home" class="hero-section">
-    <div class="hero-content">
-      <div class="hero-tag animate-tag">
-        <span class="tag-dot"></span> Available for Remote Internships
-      </div>
-      <h1 class="hero-title">
-        <span class="title-line" id="line1">Muhammad</span>
-        <span class="title-line gradient-text" id="line2">Saqlain Atta</span>
-      </h1>
-      <div class="hero-roles">
-        <span class="role-prefix">I am a </span>
-        <span class="typed-text" id="typed"></span>
-        <span class="typed-cursor">|</span>
-      </div>
-      <p class="hero-desc">
-        CS Student at UET Lahore · Web Developer · Article Writer & Web Designer at
-        <a href="https://globexauae.com/" target="_blank" class="highlight-link">Globex UAE</a>
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-primary">
-          <span>View Projects</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="#contact" class="btn-secondary">
-          <span>Get In Touch</span>
-        </a>
-      </div>
-      <div class="hero-socials">
-        <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" class="social-icon" aria-label="LinkedIn">
-          <i class="fab fa-linkedin-in"></i>
-        </a>
-        <a href="https://github.com/Atta657" target="_blank" class="social-icon" aria-label="GitHub">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="mailto:saqlainatta9898@gmail.com" class="social-icon" aria-label="Email">
-          <i class="fas fa-envelope"></i>
-        </a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="photo-wrapper">
-        <div class="photo-glow"></div>
-        <div class="photo-ring ring1"></div>
-        <div class="photo-ring ring2"></div>
-        <div class="photo-container">
-          <img src="assets/profile.png" alt="Muhammad Saqlain Atta" class="profile-photo" />
+  <!-- ══════════ HERO ══════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb ho1"></div>
+    <div class="hero-orb ho2"></div>
+    <div class="hero-orb ho3"></div>
+
+    <!-- Floating code fragments -->
+    <div class="code-frag cf1"><span class="cf-line">const dev = new Developer();</span></div>
+    <div class="code-frag cf2"><span class="cf-line">await build(portfolio);</span></div>
+    <div class="code-frag cf3"><span class="cf-line">git push origin main</span></div>
+    <div class="code-frag cf4"><span class="cf-line">npm run deploy</span></div>
+
+    <div class="hero-inner">
+      <!-- TEXT -->
+      <div class="hero-left">
+        <div class="hero-tag-line">
+          <span class="htl-slash">//</span>
+          <span class="htl-text" id="htl-text"></span>
+          <span class="htl-cur">_</span>
         </div>
-        <div class="floating-badge badge1">
-          <i class="fas fa-code"></i><span>Web Dev</span>
+
+        <h1 class="h-name" id="h-name">
+          <span class="hn-row r1">
+            <span class="char-wrap" data-word="Muhammad">Muhammad</span>
+          </span>
+          <span class="hn-row r2">
+            <span class="char-wrap gw" data-word="Saqlain">Saqlain</span>
+            <span class="char-wrap" data-word="Atta"> Atta</span>
+          </span>
+        </h1>
+
+        <p class="h-bio">
+          CS Student · <strong>UET Lahore</strong> · Website Developer Intern at
+          <a href="https://gaotek.com" target="_blank" class="hl">GAO Tek Inc.</a> —
+          building production web solutions that scale.
+        </p>
+
+        <div class="h-socials">
+          <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" class="hsoc mag" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Atta657" target="_blank" class="hsoc mag" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="mailto:saqlainatta9898@gmail.com" class="hsoc mag" aria-label="Email"><i class="fas fa-envelope"></i></a>
         </div>
-        <div class="floating-badge badge2">
-          <i class="fas fa-pen-nib"></i><span>Content</span>
-        </div>
-        <div class="floating-badge badge3">
-          <i class="fas fa-database"></i><span>SQL</span>
+
+        <div class="scroll-hint">
+          <div class="sh-line"></div>
+          <span>scroll</span>
+          <i class="fas fa-chevron-down"></i>
         </div>
       </div>
-    </div>
-    <div class="scroll-indicator">
-      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
-      <span>Scroll Down</span>
+
+      <!-- 3D PHOTO CARD -->
+      <div class="hero-right" id="hero-right">
+        <div class="card5d" id="card5d">
+          <!-- Depth layers -->
+          <div class="d5-layer l1"></div>
+          <div class="d5-layer l2"></div>
+          <div class="d5-layer l3"></div>
+
+          <!-- Corner brackets -->
+          <div class="cb cb-tl"></div>
+          <div class="cb cb-tr"></div>
+          <div class="cb cb-bl"></div>
+          <div class="cb cb-br"></div>
+
+          <!-- Scan line animation -->
+          <div class="scan-line"></div>
+
+          <!-- Orbit rings -->
+          <div class="oring or1"></div>
+          <div class="oring or2"></div>
+          <div class="oring or3"></div>
+
+          <!-- Photo -->
+          <div class="photo-frame">
+            <img src="assets/profile.png" alt="Muhammad Saqlain Atta" id="prof-img" onerror="this.style.display='none'"/>
+            <div class="photo-overlay"></div>
+          </div>
+
+          <!-- Floating tech badges -->
+          <div class="tbadge tb1 mag"><i class="fab fa-js-square"></i><span>JavaScript</span></div>
+          <div class="tbadge tb2 mag"><i class="fab fa-python"></i><span>Python</span></div>
+          <div class="tbadge tb3 mag"><i class="fas fa-database"></i><span>SQL</span></div>
+          <div class="tbadge tb4 mag"><i class="fab fa-java"></i><span>Java</span></div>
+
+          <!-- Stats bar -->
+          <div class="cstats">
+            <div class="cst"><span class="cst-n">6+</span><span class="cst-l">Projects</span></div>
+            <div class="cst-sep"></div>
+            <div class="cst"><span class="cst-n">1+</span><span class="cst-l">Internship</span></div>
+            <div class="cst-sep"></div>
+            <div class="cst"><span class="cst-n">6+</span><span class="cst-l">Languages</span></div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- ===== ABOUT SECTION ===== -->
-  <section id="about" class="about-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Who I Am</span>
-        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
-        <div class="section-line"></div>
+  <!-- ══════════ ABOUT ══════════ -->
+  <section id="about" class="section about-s">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div class="sec-tag">
+          <span class="st-num">01</span>
+          <div class="st-bar"></div>
+        </div>
+        <h2 class="sec-title">About <span class="grd">Me</span></h2>
       </div>
       <div class="about-grid">
-        <div class="about-text">
-          <p class="about-para">
-            I'm a <strong>Computer Science student at UET Lahore</strong> (4th Semester, 2025–2029),
-            passionate about building clean, functional web experiences and writing technical content.
-          </p>
-          <p class="about-para">
-            I work at <a href="https://globexauae.com/" target="_blank" class="highlight-link"><strong>Globex UAE</strong></a>
-            where I handle <strong>article posting</strong> and <strong>web page design</strong> — crafting
-            SEO-aware content, structuring web pages, and maintaining a consistent digital presence for the brand.
-          </p>
-          <p class="about-para">
-            My technical foundation spans <strong>OOP, Data Structures, and full-lifecycle project delivery</strong>.
-            I'm comfortable picking up new platforms fast and currently building toward CMS-based development with WordPress.
-          </p>
+        <div class="about-visual fi-left">
+          <div class="av-frame">
+            <div class="av-glow"></div>
+            <img src="assets/profile.png" alt="Muhammad Saqlain Atta" class="av-img"/>
+            <div class="av-scan"></div>
+            <div class="av-corner acl"></div>
+            <div class="av-corner acr"></div>
+          </div>
+          <div class="av-pill">
+            <div class="avp-ring"></div>
+            <span class="avp-n">1+</span>
+            <span class="avp-l">Year Exp</span>
+          </div>
+          <div class="av-tag at1"><i class="fas fa-code"></i> Web Dev</div>
+          <div class="av-tag at2"><i class="fas fa-server"></i> Backend</div>
+        </div>
+
+        <div class="about-text fi-right">
+          <p class="ap ap-lead"><strong>I am a dedicated Computer Science student at UET Lahore with a strong passion for software engineering, full-stack web development, and problem solving.</strong></p>
+
+          <p class="ap">Currently, I work as a Website Developer at <strong>GAO Tek Inc.</strong>, where I contribute to commercial enterprise platforms including <strong>Petrovia AI</strong> and <strong>AeroMFG AI</strong>. My experience spans full-stack web architectures, database design (PostgreSQL, SQL), data structures &amp; algorithms in C++, and modern frontend frameworks (React, JavaScript, TailwindCSS).</p>
+
+          <p class="ap">I also serve as an Article Writer &amp; Web Designer at <strong>Globex UAE</strong>, crafting technical documentation and structured digital content. I enjoy collaborating in team environments, applying agile methodologies, and turning complex ideas into clean, functional code.</p>
+
           <div class="about-stats">
-            <div class="stat-item">
-              <span class="stat-num" data-count="5">0</span><span class="stat-plus">+</span>
-              <p>Projects Built</p>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num" data-count="6">0</span><span class="stat-plus">+</span>
-              <p>Languages Known</p>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num" data-count="1">0</span><span class="stat-plus">+</span>
-              <p>Years Experience</p>
-            </div>
+            <div class="astat fi-up"><span class="astat-n" data-count="6">0</span><sup>+</sup><p>Projects</p></div>
+            <div class="astat fi-up" style="--fi-d:80ms"><span class="astat-n" data-count="6">0</span><sup>+</sup><p>Languages</p></div>
+            <div class="astat fi-up" style="--fi-d:160ms"><span class="astat-n" data-count="1">0</span><sup>+</sup><p>Internship</p></div>
+            <div class="astat fi-up" style="--fi-d:240ms"><span class="astat-n" data-count="10">0</span><sup>+</sup><p>Clients</p></div>
           </div>
-        </div>
-        <div class="about-details">
-          <div class="detail-card glass-card">
-            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-            <p class="detail-main">University of Engineering & Technology</p>
-            <p class="detail-sub">B.Sc. Computer Science · 4th Semester</p>
-            <p class="detail-sub">2025 – 2029</p>
-          </div>
-          <div class="detail-card glass-card">
-            <h3><i class="fas fa-briefcase"></i> Current Role</h3>
-            <p class="detail-main">Globex UAE</p>
-            <p class="detail-sub">Article Writer & Web Page Designer</p>
-            <p class="detail-sub">
-              <a href="https://globexauae.com/" target="_blank" class="highlight-link">globexauae.com</a>
-            </p>
-          </div>
-          <div class="detail-card glass-card">
-            <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
-            <p class="detail-main">MuzaffarGarh, Pakistan</p>
-            <p class="detail-sub">Open to Remote Worldwide</p>
+
+          <!-- Info grid matching screenshot layout -->
+          <div class="about-info-grid fi-up">
+            <div class="aig-item">
+              <span class="aig-label">INSTITUTION</span>
+              <span class="aig-val">UET Lahore (BS Computer Science)</span>
+            </div>
+            <div class="aig-item">
+              <span class="aig-label">CURRENT COMPANY</span>
+              <span class="aig-val">GAO Tek Inc. (Website Developer)</span>
+            </div>
+            <div class="aig-item">
+              <span class="aig-label">LOCATION</span>
+              <span class="aig-val">MuzaffarGarh / Lahore, Pakistan</span>
+            </div>
+            <div class="aig-item">
+              <span class="aig-label">EMAIL</span>
+              <a href="mailto:saqlainatta9898@gmail.com" class="aig-val aig-link">saqlainatta9898@gmail.com</a>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== SKILLS SECTION ===== -->
-  <section id="skills" class="skills-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">What I Know</span>
-        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
-        <div class="section-line"></div>
+  <!-- ══════════ SKILLS ══════════ -->
+  <section id="skills" class="section skills-s">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div class="sec-tag"><span class="st-num">02</span><div class="st-bar"></div></div>
+        <h2 class="sec-title">Technical <span class="grd">Arsenal</span></h2>
       </div>
-      <div class="skills-grid">
 
-        <div class="skill-category glass-card">
-          <div class="skill-cat-header">
-            <i class="fas fa-code"></i>
-            <h3>Languages</h3>
+      <!-- Rotating 3D Cube -->
+      <div class="skills-layout">
+        <div class="cube-stage fi-left">
+          <div class="cube-scene">
+            <div class="cube3d" id="cube3d">
+              <div class="cface cf-front"><i class="fab fa-js-square"></i><span>JS</span></div>
+              <div class="cface cf-back"><i class="fab fa-python"></i><span>Python</span></div>
+              <div class="cface cf-right"><i class="fab fa-html5"></i><span>HTML5</span></div>
+              <div class="cface cf-left"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+              <div class="cface cf-top"><i class="fab fa-java"></i><span>Java</span></div>
+              <div class="cface cf-bottom"><i class="fab fa-github"></i><span>Git</span></div>
+            </div>
           </div>
-          <div class="skill-pills">
-            <span class="pill">C++</span>
-            <span class="pill">C#</span>
-            <span class="pill">Java</span>
-            <span class="pill">Python</span>
-            <span class="pill">JavaScript</span>
-            <span class="pill">SQL</span>
-          </div>
+          <div class="cube-ring cr1"></div>
+          <div class="cube-ring cr2"></div>
+          <p class="cube-label">360° Tech Stack</p>
         </div>
 
-        <div class="skill-category glass-card">
-          <div class="skill-cat-header">
-            <i class="fas fa-globe"></i>
-            <h3>Web & Content</h3>
+        <div class="skill-groups">
+          <div class="sg fi-up" style="--fi-d:0ms">
+            <div class="sg-top"><div class="sg-ico"><i class="fas fa-code"></i></div><h3>Languages</h3></div>
+            <div class="pills"><span>C++</span><span>C#</span><span>Java</span><span>Python</span><span>JavaScript</span><span>SQL</span></div>
           </div>
-          <div class="skill-pills">
-            <span class="pill">HTML5</span>
-            <span class="pill">CSS3</span>
-            <span class="pill">Responsive Design</span>
-            <span class="pill">On-Page SEO</span>
-            <span class="pill">Content Structuring</span>
+          <div class="sg fi-up" style="--fi-d:60ms">
+            <div class="sg-top"><div class="sg-ico"><i class="fas fa-layer-group"></i></div><h3>Web Stack</h3></div>
+            <div class="pills"><span>HTML5</span><span>CSS3</span><span>React</span><span>TailwindCSS</span><span>Node.js</span><span>REST APIs</span><span>Responsive</span><span>SEO</span><span>WordPress</span></div>
           </div>
-        </div>
-
-        <div class="skill-category glass-card">
-          <div class="skill-cat-header">
-            <i class="fas fa-database"></i>
-            <h3>Databases</h3>
+          <div class="sg fi-up" style="--fi-d:120ms">
+            <div class="sg-top"><div class="sg-ico"><i class="fas fa-database"></i></div><h3>Databases</h3></div>
+            <div class="pills"><span>MySQL</span><span>SQL Server</span><span>PostgreSQL</span></div>
           </div>
-          <div class="skill-pills">
-            <span class="pill">MySQL</span>
-            <span class="pill">SQL Server</span>
-            <span class="pill">PostgreSQL</span>
+          <div class="sg fi-up" style="--fi-d:180ms">
+            <div class="sg-top"><div class="sg-ico"><i class="fas fa-tools"></i></div><h3>Tools</h3></div>
+            <div class="pills"><span>Git / GitHub</span><span>OOP</span><span>Data Structures</span><span>Agile</span><span>Software Eng.</span></div>
           </div>
         </div>
-
-        <div class="skill-category glass-card">
-          <div class="skill-cat-header">
-            <i class="fas fa-tools"></i>
-            <h3>Tools & Concepts</h3>
-          </div>
-          <div class="skill-pills">
-            <span class="pill">Git / GitHub</span>
-            <span class="pill">OOP</span>
-            <span class="pill">Data Structures</span>
-            <span class="pill">File Handling</span>
-            <span class="pill">Software Eng.</span>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card">
-          <div class="skill-cat-header">
-            <i class="fas fa-pen-alt"></i>
-            <h3>Office & Writing</h3>
-          </div>
-          <div class="skill-pills">
-            <span class="pill">MS Word (Advanced)</span>
-            <span class="pill">Excel</span>
-            <span class="pill">PowerPoint</span>
-            <span class="pill">Tech Documentation</span>
-          </div>
-        </div>
-
-        <div class="skill-category glass-card">
-          <div class="skill-cat-header">
-            <i class="fas fa-star"></i>
-            <h3>Core Competencies</h3>
-          </div>
-          <div class="skill-pills">
-            <span class="pill">Attention to Detail</span>
-            <span class="pill">Team Collaboration</span>
-            <span class="pill">Debugging & Testing</span>
-            <span class="pill">Self-Directed Learning</span>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ===== EXPERIENCE SECTION ===== -->
-  <section id="experience" class="experience-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">My Journey</span>
-        <h2 class="section-title">Experience & <span class="gradient-text">Work</span></h2>
-        <div class="section-line"></div>
+  <!-- ══════════ EXPERIENCE ══════════ -->
+  <section id="experience" class="section exp-s">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div class="sec-tag"><span class="st-num">03</span><div class="st-bar"></div></div>
+        <h2 class="sec-title">Experience &amp; <span class="grd">Journey</span></h2>
       </div>
+
       <div class="timeline">
-
-        <div class="timeline-item left reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content glass-card">
-            <div class="timeline-badge">Current</div>
-            <h3>Article Writer & Web Designer</h3>
-            <h4><a href="https://globexauae.com/" target="_blank" class="highlight-link">Globex UAE</a></h4>
-            <p class="timeline-date"><i class="fas fa-calendar"></i> 2024 – Present</p>
-            <ul class="timeline-list">
-              <li>Write and post SEO-optimized articles on the Globex UAE website</li>
-              <li>Design and structure web pages for consistent brand presentation</li>
-              <li>Apply on-page SEO techniques — meta structuring, heading hierarchy, keyword placement</li>
-              <li>Maintain content calendar and ensure timely publication of digital assets</li>
-              <li>Collaborate on improving UX layout of existing web pages</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>SEO</span><span>Web Design</span><span>Content Writing</span><span>HTML/CSS</span>
+        <!-- GAO TEK -->
+        <div class="te fi-up">
+          <div class="te-spine"><div class="te-node active-node"></div><div class="te-line"></div></div>
+          <div class="te-card gc">
+            <div class="tec-top">
+              <div class="tec-ico"><i class="fas fa-globe"></i></div>
+              <div class="tec-meta">
+                <span class="tec-badge">Current · Internship</span>
+                <h3>Website Developer (Internship)</h3>
+                <h4><a href="https://gaotek.com" target="_blank" class="hl">GAO Tek Inc.</a><span class="tec-loc"> · 2026 – Present &nbsp;·&nbsp; USA / Canada (Remote)</span></h4>
+              </div>
             </div>
+
+            <div class="tec-about">
+              <p><strong>About GAO Tek Inc.:</strong> A premier multinational enterprise headquartered in New York and Toronto, recognized globally for engineering test equipment, telecommunication systems, fiber optics, RFID, and industrial IoT solutions.</p>
+            </div>
+
+            <ul class="tec-list">
+              <li>Developing, enhancing, and maintaining high-traffic commercial web platforms and enterprise user interfaces</li>
+              <li>Collaborating with international engineering and product teams to integrate responsive frontend features and RESTful endpoints</li>
+              <li>Engineered and contributed to major commercial AI platform deployments</li>
+            </ul>
+
+            <!-- Platform cards matching screenshot -->
+            <div class="platform-box">
+              <p class="pb-title">Commercial Platforms Engineered:</p>
+              <div class="platform-cards">
+                <div class="plat-card">
+                  <div class="plat-head">
+                    <strong>Petrovia AI</strong>
+                    <a href="https://petroviaai.com/" target="_blank" class="plat-link"><i class="fas fa-external-link-alt"></i></a>
+                  </div>
+                  <p>Enterprise AI Solutions platform for energy, petroleum analytics, and predictive data systems.</p>
+                  <a href="https://petroviaai.com/" target="_blank" class="plat-url">https://petroviaai.com/</a>
+                </div>
+                <div class="plat-card">
+                  <div class="plat-head">
+                    <strong>AeroMFG AI</strong>
+                    <a href="https://aeromfgai.com/" target="_blank" class="plat-link"><i class="fas fa-external-link-alt"></i></a>
+                  </div>
+                  <p>Intelligent aerospace manufacturing automation and precision component verification platform.</p>
+                  <a href="https://aeromfgai.com/" target="_blank" class="plat-url">https://aeromfgai.com/</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="tec-tags"><span>HTML/CSS/JS</span><span>WordPress</span><span>React</span><span>TailwindCSS</span><span>Node.js</span><span>SEO</span><span>Remote</span><span>Agile</span></div>
           </div>
         </div>
 
-        <div class="timeline-item right reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content glass-card">
-            <h3>Technical Lead / Developer</h3>
-            <h4>UET Lahore · Software Dev Projects</h4>
-            <p class="timeline-date"><i class="fas fa-calendar"></i> 2025 – Present</p>
-            <ul class="timeline-list">
-              <li>Spearheaded Git/GitHub version control setups for automated lab tracking</li>
-              <li>Collaborated in agile sprint cycles to build 5+ terminal and desktop clients</li>
-              <li>Authored detailed technical documentation for each project</li>
-              <li>Led a 5-member team for PharmaPlus — a real client project</li>
-            </ul>
-            <div class="timeline-tags">
-              <span>Git</span><span>Agile</span><span>Team Lead</span><span>Documentation</span>
+        <!-- GLOBEX -->
+        <div class="te fi-up" style="--fi-d:100ms">
+          <div class="te-spine"><div class="te-node"></div><div class="te-line"></div></div>
+          <div class="te-card gc">
+            <div class="tec-top">
+              <div class="tec-ico"><i class="fas fa-pen-nib"></i></div>
+              <div class="tec-meta">
+                <h3>Article Writer &amp; Web Designer</h3>
+                <h4><a href="https://globexauae.com/" target="_blank" class="hl">Globex UAE</a></h4>
+                <p class="tec-date"><i class="fas fa-calendar-alt"></i> 2024 – 2025</p>
+              </div>
             </div>
+            <ul class="tec-list">
+              <li>Wrote and published SEO-optimised articles boosting organic search visibility</li>
+              <li>Designed and structured web pages maintaining consistent brand identity</li>
+              <li>Applied on-page SEO — meta structuring, heading hierarchy, keyword placement</li>
+            </ul>
+            <div class="tec-tags"><span>SEO</span><span>Content Writing</span><span>Web Design</span><span>HTML/CSS</span></div>
+          </div>
+        </div>
+
+        <!-- UET -->
+        <div class="te fi-up" style="--fi-d:200ms">
+          <div class="te-spine"><div class="te-node"></div></div>
+          <div class="te-card gc">
+            <div class="tec-top">
+              <div class="tec-ico"><i class="fas fa-university"></i></div>
+              <div class="tec-meta">
+                <h3>Technical Lead / Developer</h3>
+                <h4>UET Lahore · Software Dev Projects</h4>
+                <p class="tec-date"><i class="fas fa-calendar-alt"></i> 2025 – Present</p>
+              </div>
+            </div>
+            <ul class="tec-list">
+              <li>Led 5-member team for PharmaPlus — a real external client project</li>
+              <li>Built 5+ terminal and desktop applications across semesters</li>
+              <li>Spearheaded Git/GitHub version control and agile sprints</li>
+            </ul>
+            <div class="tec-tags"><span>Git</span><span>Team Lead</span><span>Agile</span><span>Documentation</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PROJECTS ══════════ -->
+  <section id="projects" class="section proj-s">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div class="sec-tag"><span class="st-num">04</span><div class="st-bar"></div></div>
+        <h2 class="sec-title">Featured <span class="grd">Projects</span></h2>
+      </div>
+
+      <!-- Interactive Workstation -->
+      <div class="workstation fi-up">
+        <div class="ws-header">
+          <div class="ws-indicator"><span class="ws-dot"></span> Interactive Workstation — Live Project Previews</div>
+          <div class="ws-tabs" id="ws-tabs">
+            <button class="ws-tab active" data-tab="petrovia">Petrovia AI</button>
+            <button class="ws-tab" data-tab="aeromfg">AeroMFG AI</button>
+            <button class="ws-tab" data-tab="pharma">PharmaPlus</button>
+            <button class="ws-tab" data-tab="hospital">Hospital Web</button>
+            <button class="ws-tab" data-tab="library">Library Sys</button>
+            <button class="ws-tab" data-tab="game">Unity Game</button>
+          </div>
+        </div>
+
+        <div class="ws-stage" id="ws-stage">
+          <!-- 3D rotatable container -->
+          <div class="ws-cube-wrap" id="ws-cube-wrap">
+            <div class="ws-screen" id="ws-screen">
+              <!-- Content injected by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project cards below workstation -->
+      <div class="proj-grid-new" id="proj-cards-row">
+
+        <!-- Petrovia AI -->
+        <div class="pnc fi-up" style="--fi-d:0ms">
+          <div class="pnc-img pnc-img-petrovia"></div>
+          <div class="pnc-body">
+            <div class="pnc-meta">Commercial &nbsp;·&nbsp; <span class="pnc-co">GAO Tek Inc.</span><a href="https://petroviaai.com/" target="_blank" class="pnc-ext"><i class="fas fa-external-link-alt"></i></a></div>
+            <h3>Petrovia AI</h3>
+            <p>Enterprise AI solutions platform engineered for the global petroleum and energy analytics industry. Features real-time seismic data processing and predictive reservoir models.</p>
+            <div class="pnc-tags"><span>HTML/CSS</span><span>JavaScript</span><span>WordPress</span><span>SEO</span></div>
+            <a href="https://petroviaai.com/" target="_blank" class="pnc-visit">Visit Live Platform <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- AeroMFG AI -->
+        <div class="pnc fi-up" style="--fi-d:100ms">
+          <div class="pnc-img pnc-img-aeromfg"></div>
+          <div class="pnc-body">
+            <div class="pnc-meta">Commercial &nbsp;·&nbsp; <span class="pnc-co">GAO Tek Inc.</span><a href="https://aeromfgai.com/" target="_blank" class="pnc-ext"><i class="fas fa-external-link-alt"></i></a></div>
+            <h3>AeroMFG AI</h3>
+            <p>Intelligent aerospace manufacturing platform streamlining precision engineering, smart factory automation, and component lifecycle verification.</p>
+            <div class="pnc-tags"><span>HTML/CSS</span><span>JavaScript</span><span>WordPress</span><span>SEO</span></div>
+            <a href="https://aeromfgai.com/" target="_blank" class="pnc-visit">Visit Live Platform <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- PharmaPlus -->
+        <div class="pnc fi-up" style="--fi-d:200ms">
+          <div class="pnc-img pnc-img-pharma"></div>
+          <div class="pnc-body">
+            <div class="pnc-meta">Client Project &nbsp;·&nbsp; <span class="pnc-co">UET Lahore</span></div>
+            <h3>PharmaPlus</h3>
+            <p>Full-lifecycle pharmaceutical management system for a real external client. Led 5-member team, built medical rep tracking, authored complete system architecture documentation.</p>
+            <div class="pnc-tags"><span>Java</span><span>SQL</span><span>HTML/CSS</span><span>Team Lead</span></div>
+          </div>
+        </div>
+
+        <!-- Hospital Web -->
+        <div class="pnc fi-up" style="--fi-d:300ms">
+          <div class="pnc-img pnc-img-hospital"></div>
+          <div class="pnc-body">
+            <div class="pnc-meta">Academic Project &nbsp;·&nbsp; <span class="pnc-co">AICT</span></div>
+            <h3>Hospital Management Web</h3>
+            <p>Responsive web interface for hospital operations. Reduced patient registration errors by 30% via redesigned form UI. Built integrated live patient queue and bed tracking dashboard.</p>
+            <div class="pnc-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span></div>
+          </div>
+        </div>
+
+        <!-- Library Management System -->
+        <div class="pnc fi-up" style="--fi-d:400ms">
+          <div class="pnc-img pnc-img-library"></div>
+          <div class="pnc-body">
+            <div class="pnc-meta">C++ &amp; Data Structures &nbsp;·&nbsp; <span class="pnc-co">UET Lahore</span></div>
+            <h3>Library Management System</h3>
+            <p>High-performance persistent record indexing system in C++. Implemented custom sorting and searching algorithms with binary file handling for instant book queries.</p>
+            <div class="pnc-tags"><span>C++</span><span>Data Structures</span><span>Algorithms</span><span>File I/O</span></div>
+          </div>
+        </div>
+
+        <!-- Unity Game -->
+        <div class="pnc fi-up" style="--fi-d:500ms">
+          <div class="pnc-img pnc-img-game"></div>
+          <div class="pnc-body">
+            <div class="pnc-meta">Game Dev &nbsp;·&nbsp; <span class="pnc-co">UET Lahore</span></div>
+            <h3>Highway Survival Game</h3>
+            <p>2D arcade scrolling engine with custom collision rules, frame-rate throttling, and memory safety. Built with clean OOP architecture in Unity game engine.</p>
+            <div class="pnc-tags"><span>C#</span><span>Unity</span><span>OOP</span><span>Game Dev</span></div>
           </div>
         </div>
 
@@ -337,188 +482,63 @@
     </div>
   </section>
 
-  <!-- ===== PROJECTS SECTION ===== -->
-  <section id="projects" class="projects-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">What I've Built</span>
-        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="projects-grid">
-
-        <div class="project-card glass-card reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon"><i class="fas fa-hospital"></i></div>
-            <div class="project-status completed">Completed</div>
-          </div>
-          <h3 class="project-title">Hospital Management System</h3>
-          <p class="project-stack">HTML5 & CSS3 · AICT Project</p>
-          <p class="project-desc">
-            Responsive web interface for hospital operations. Reduced patient registration errors by 30%
-            by redesigning form-entry UI and validation logic. Built integrated web terminal to automate
-            patient logs, scheduling, and live room queries.
-          </p>
-          <div class="project-tags">
-            <span>HTML5</span><span>CSS3</span><span>Responsive UI</span><span>Form Validation</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon"><i class="fas fa-pills"></i></div>
-            <div class="project-status completed">Completed</div>
-          </div>
-          <h3 class="project-title">PharmaPlus</h3>
-          <p class="project-stack">Java · SQL · HTML5 · CSS3 · 5-member Team · Real Client</p>
-          <p class="project-desc">
-            Full lifecycle pharmaceutical management system built for a real external client.
-            Directed a 5-member team, tracking medical rep interactions. Authored system architecture
-            documentation for both academic and client review.
-          </p>
-          <div class="project-tags">
-            <span>Java</span><span>SQL</span><span>Team Lead</span><span>Client Project</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon"><i class="fas fa-book"></i></div>
-            <div class="project-status completed">Completed</div>
-          </div>
-          <h3 class="project-title">Library Management System</h3>
-          <p class="project-stack">C++ · Data Structures</p>
-          <p class="project-desc">
-            Console application with secure file handling for multi-session persistent record indexing.
-            Designed custom search/sort algorithms significantly improving book query performance
-            and record retrieval times.
-          </p>
-          <div class="project-tags">
-            <span>C++</span><span>Data Structures</span><span>Algorithms</span><span>File I/O</span>
-          </div>
-        </div>
-
-        <div class="project-card glass-card reveal">
-          <div class="project-glow"></div>
-          <div class="project-header">
-            <div class="project-icon"><i class="fas fa-gamepad"></i></div>
-            <div class="project-status completed">Completed</div>
-          </div>
-          <h3 class="project-title">Highway Survival Game</h3>
-          <p class="project-stack">C# · OOP · Unity Development</p>
-          <p class="project-desc">
-            2D arcade scrolling engine with custom object collision rules. Implemented strict
-            debugging and unit testing for frame-rate throttling and memory safety.
-            Built with clean OOP architecture using Unity.
-          </p>
-          <div class="project-tags">
-            <span>C#</span><span>Unity</span><span>OOP</span><span>Game Dev</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT SECTION ===== -->
-  <section id="contact" class="contact-section section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Let's Connect</span>
-        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
-        <div class="section-line"></div>
+  <!-- ══════════ CONTACT ══════════ -->
+  <section id="contact" class="section contact-s">
+    <div class="wrap">
+      <div class="sec-hd">
+        <div class="sec-tag"><span class="st-num">05</span><div class="st-bar"></div></div>
+        <h2 class="sec-title">Get In <span class="grd">Touch</span></h2>
       </div>
       <div class="contact-grid">
-        <div class="contact-info">
-          <p class="contact-intro">
-            I'm actively seeking remote internships in web development, technical content writing,
-            and software engineering. Let's talk!
-          </p>
-          <div class="contact-items">
-            <div class="contact-item glass-card">
-              <i class="fas fa-envelope"></i>
-              <div>
-                <p class="ci-label">Email</p>
-                <a href="mailto:saqlainatta9898@gmail.com" class="ci-value">saqlainatta9898@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-item glass-card">
-              <i class="fas fa-phone"></i>
-              <div>
-                <p class="ci-label">Phone</p>
-                <a href="tel:+923196889575" class="ci-value">+92 319 6889575</a>
-              </div>
-            </div>
-            <div class="contact-item glass-card">
-              <i class="fas fa-map-marker-alt"></i>
-              <div>
-                <p class="ci-label">Location</p>
-                <p class="ci-value">MuzaffarGarh, Pakistan</p>
-              </div>
-            </div>
-            <div class="contact-item glass-card">
-              <i class="fab fa-linkedin-in"></i>
-              <div>
-                <p class="ci-label">LinkedIn</p>
-                <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" class="ci-value">saqlain-atta-900bb8350</a>
-              </div>
-            </div>
+        <div class="ct-left fi-left">
+          <h3 class="ct-hl">Let's build something<br/><span class="grd">remarkable together.</span></h3>
+          <p class="ct-sub">Open to new projects, collaborations, and remote opportunities in web development and software engineering.</p>
+          <div class="ct-items">
+            <a href="mailto:saqlainatta9898@gmail.com" class="cti gc"><div class="cti-ic"><i class="fas fa-envelope"></i></div><div><p class="cti-l">Email</p><p class="cti-v">saqlainatta9898@gmail.com</p></div></a>
+            <a href="tel:+923196889575" class="cti gc"><div class="cti-ic"><i class="fas fa-phone"></i></div><div><p class="cti-l">Phone</p><p class="cti-v">+92 319 6889575</p></div></a>
+            <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" class="cti gc"><div class="cti-ic"><i class="fab fa-linkedin-in"></i></div><div><p class="cti-l">LinkedIn</p><p class="cti-v">saqlain-atta-900bb8350</p></div></a>
+            <div class="cti gc"><div class="cti-ic"><i class="fas fa-map-marker-alt"></i></div><div><p class="cti-l">Location</p><p class="cti-v">MuzaffarGarh, Pakistan</p></div></div>
           </div>
         </div>
-
-        <form class="contact-form glass-card" id="contact-form">
-          <div id="form-message" class="form-message hidden"></div>
-          <div class="form-group">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" placeholder="your@email.com" required />
-          </div>
-          <div class="form-group">
-            <label for="subject">Subject</label>
-            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me more..." required></textarea>
-          </div>
-          <button type="submit" class="btn-primary btn-submit" id="submit-btn">
-            <span id="btn-text">Send Message</span>
-            <i class="fas fa-paper-plane" id="btn-icon"></i>
-            <div class="btn-loader hidden" id="btn-loader"></div>
+        <!-- Infallible background frame for direct email dispatch -->
+        <iframe name="sub_iframe" id="sub_iframe" style="display:none;" aria-hidden="true"></iframe>
+        <form class="ct-form gc fi-right" id="ct-form" action="https://formsubmit.co/saqlainatta9898@gmail.com" method="POST" target="sub_iframe">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_subject" value="New Portfolio Message from Website">
+          <div id="form-msg" class="fmsg hidden"></div>
+          <div class="fg"><label>Full Name</label><input type="text" name="name" id="f-name" placeholder="Your full name" required/></div>
+          <div class="fg"><label>Email</label><input type="email" name="email" id="f-email" placeholder="your@email.com" required/></div>
+          <div class="fg"><label>Subject</label><input type="text" name="subject" id="f-subj" placeholder="What's this about?" required/></div>
+          <div class="fg"><label>Message</label><textarea name="message" id="f-msg" rows="5" placeholder="Tell me about your project..." required></textarea></div>
+          <button type="submit" class="btn-glow w100" id="sub-btn">
+            <span id="sub-txt">Send Message</span>
+            <i class="fas fa-paper-plane" id="sub-ico"></i>
+            <div class="btn-spin hidden" id="sub-spin"></div>
           </button>
         </form>
       </div>
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-logo">
-          <span class="logo-bracket">&lt;</span>
-          <span class="logo-text">Saqlain</span>
-          <span class="logo-bracket">/&gt;</span>
-        </div>
-        <p class="footer-copy">© 2026 Muhammad Saqlain Atta. Built with passion.</p>
-        <div class="footer-socials">
-          <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://github.com/Atta657" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="mailto:saqlainatta9898@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    <div class="wrap">
+      <div class="ft-inner">
+        <div class="ft-brand"><div class="brand-ico">S</div><span>aqlain<span class="nd">.</span></span></div>
+        <p class="ft-copy">© 2026 Muhammad Saqlain Atta — Crafted with precision.</p>
+        <div class="ft-soc">
+          <a href="https://linkedin.com/in/saqlain-atta-900bb8350" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Atta657" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="mailto:saqlainatta9898@gmail.com"><i class="fas fa-envelope"></i></a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
